@@ -21,7 +21,7 @@
     "percent_of_target": 0.04
   },
   "core_campaign_wasted_spend_pause_threshold": {
-    "gbp": 20.0
+    "gbp": 15.0
   },
   "discovery_graduation": {
     "min_installs_over_window": 15

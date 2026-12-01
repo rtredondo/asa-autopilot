@@ -87009,7 +87009,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-24,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-07-30),1.20,,0.74,0.60,62.34,84,cooldown_active,0
 2026-07-24,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-07-30),0.80,,0.76,0.60,46.06,61,cooldown_active,0
 2026-07-24,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-07-30),4.32,,0.75,0.60,69.44,93,cooldown_active,0
-2026-07-24,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,4.54,,null,0.60,17.83,0,cooldown_active,0
+2026-07-24,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-07-30),4.54,,null,0.60,17.83,0,cooldown_active,0
 2026-07-24,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,bid_decrease,cpa_above_target,0.24,0.23,0.63,0.60,77.00,122,none,0
 2026-07-24,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-07-30),2.44,,0.83,0.60,116.59,141,cooldown_active,0
 2026-07-24,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-07-30),0.47,,0.74,0.60,152.19,206,cooldown_active,0
@@ -88707,7 +88707,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-25,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-07-30),4.86,,0.73,0.60,59.45,81,cooldown_active,0
 2026-07-25,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-07-30),2.87,,0.76,0.60,47.10,62,cooldown_active,0
 2026-07-25,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-07-30),1.70,,0.74,0.60,63.28,86,cooldown_active,0
-2026-07-25,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,2.49,,null,0.60,16.48,0,cooldown_active,0
+2026-07-25,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-07-30),2.49,,null,0.60,16.48,0,cooldown_active,0
 2026-07-25,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-02),1.01,,0.63,0.60,71.99,115,cooldown_active,0
 2026-07-25,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-07-30),2.50,,0.83,0.60,107.88,130,cooldown_active,0
 2026-07-25,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-07-30),2.59,,0.73,0.60,144.46,199,cooldown_active,0
@@ -90405,7 +90405,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-26,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-07-30),1.76,,0.75,0.60,57.63,77,cooldown_active,0
 2026-07-26,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-07-30),2.71,,0.77,0.60,42.94,56,cooldown_active,0
 2026-07-26,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-07-30),2.76,,0.71,0.60,61.79,87,cooldown_active,0
-2026-07-26,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,2.78,,null,0.60,19.06,0,cooldown_active,0
+2026-07-26,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-07-30),2.78,,null,0.60,19.06,0,cooldown_active,0
 2026-07-26,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-02),2.14,,0.63,0.60,77.19,123,cooldown_active,0
 2026-07-26,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-07-30),4.51,,0.84,0.60,105.22,125,cooldown_active,0
 2026-07-26,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-07-30),3.77,,0.74,0.60,153.86,207,cooldown_active,0
@@ -92103,7 +92103,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-27,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-07-30),3.44,,0.78,0.60,58.91,76,cooldown_active,0
 2026-07-27,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-07-30),4.85,,0.76,0.60,44.30,58,cooldown_active,0
 2026-07-27,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-07-30),3.92,,0.73,0.60,65.17,89,cooldown_active,0
-2026-07-27,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,4.01,,null,0.60,18.89,0,cooldown_active,0
+2026-07-27,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-07-30),4.01,,null,0.60,18.89,0,cooldown_active,0
 2026-07-27,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.35,,0.60,0.60,79.03,131,cooldown_active,0
 2026-07-27,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-07-30),4.73,,0.82,0.60,108.47,133,cooldown_active,0
 2026-07-27,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-07-30),2.15,,0.75,0.60,153.36,204,cooldown_active,0
@@ -93801,7 +93801,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-28,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-07-30),2.51,,0.74,0.60,64.28,87,cooldown_active,0
 2026-07-28,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-07-30),0.82,,0.76,0.60,46.54,61,cooldown_active,0
 2026-07-28,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-07-30),3.74,,0.73,0.60,69.47,95,cooldown_active,0
-2026-07-28,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,4.35,,null,0.60,19.40,0,cooldown_active,0
+2026-07-28,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-07-30),4.35,,null,0.60,19.40,0,cooldown_active,0
 2026-07-28,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.92,,0.62,0.60,81.58,132,cooldown_active,0
 2026-07-28,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-07-30),1.10,,0.81,0.60,108.89,134,cooldown_active,0
 2026-07-28,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-07-30),3.48,,0.74,0.60,152.42,207,cooldown_active,0
@@ -95499,7 +95499,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-29,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-07-30),3.30,,0.78,0.60,63.87,82,cooldown_active,0
 2026-07-29,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-07-30),3.67,,0.78,0.60,52.75,68,cooldown_active,0
 2026-07-29,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-07-30),2.66,,0.72,0.60,63.93,89,cooldown_active,0
-2026-07-29,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,2.35,,null,0.60,19.33,0,cooldown_active,0
+2026-07-29,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-07-30),2.35,,null,0.60,19.33,0,cooldown_active,0
 2026-07-29,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,4.23,,0.62,0.60,81.01,131,cooldown_active,0
 2026-07-29,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-07-30),2.26,,0.84,0.60,97.96,116,cooldown_active,0
 2026-07-29,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-07-30),2.02,,0.75,0.60,144.54,194,cooldown_active,0
@@ -97197,7 +97197,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-30,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-07-30),2.03,,0.79,0.60,63.80,81,cooldown_active,0
 2026-07-30,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-07-30),1.16,,0.78,0.60,50.09,64,cooldown_active,0
 2026-07-30,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-07-30),3.54,,0.72,0.60,67.77,94,cooldown_active,0
-2026-07-30,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,0.24,,null,0.60,19.36,0,cooldown_active,0
+2026-07-30,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-07-30),0.24,,null,0.60,19.36,0,cooldown_active,0
 2026-07-30,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.44,,0.60,0.60,78.97,131,cooldown_active,0
 2026-07-30,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-07-30),2.55,,0.81,0.60,102.12,126,cooldown_active,0
 2026-07-30,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-07-30),3.08,,0.71,0.60,131.56,184,cooldown_active,0
@@ -98895,7 +98895,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-07-31,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,bid_decrease,cpa_above_target,3.83,3.06,0.77,0.60,64.37,84,none,0
 2026-07-31,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,bid_decrease,cpa_above_target,0.91,0.73,0.80,0.60,50.61,63,none,0
 2026-07-31,EQLS_DK_Competitor,competitor,10130024,tone control,T4,bid_decrease,cpa_above_target,2.02,1.62,0.73,0.60,58.85,81,none,0
-2026-07-31,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,no_data_in_window,2.81,,null,0.60,19.10,0,none,0
+2026-07-31,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,pause,wasted_spend_pause,2.81,,null,0.60,19.10,0,none,0
 2026-07-31,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,4.03,,0.60,0.60,84.31,140,cooldown_active,0
 2026-07-31,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,bid_decrease,cpa_above_target,3.93,3.14,0.78,0.60,104.54,134,none,0
 2026-07-31,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,bid_decrease,cpa_above_target,1.32,1.08,0.71,0.60,135.67,191,none,0
@@ -100593,7 +100593,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-01,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),4.70,,0.75,0.60,65.69,88,cooldown_active,0
 2026-08-01,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),0.81,,0.83,0.60,48.05,58,cooldown_active,0
 2026-08-01,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),3.21,,0.73,0.60,65.26,90,cooldown_active,0
-2026-08-01,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,pause,wasted_spend_pause,0.57,,null,0.60,20.96,0,none,0
+2026-08-01,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),0.57,,null,0.60,20.96,0,cooldown_active,0
 2026-08-01,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.03,,0.59,0.60,86.82,146,cooldown_active,0
 2026-08-01,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),3.73,,0.80,0.60,111.29,139,cooldown_active,0
 2026-08-01,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),4.35,,0.72,0.60,131.63,183,cooldown_active,0
@@ -102291,7 +102291,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-02,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),0.41,,0.71,0.60,65.46,92,cooldown_active,0
 2026-08-02,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),3.44,,0.83,0.60,50.82,61,cooldown_active,0
 2026-08-02,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),1.10,,0.72,0.60,63.70,88,cooldown_active,0
-2026-08-02,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),3.89,,null,0.60,20.73,0,cooldown_active,0
+2026-08-02,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),3.89,,null,0.60,20.73,0,cooldown_active,0
 2026-08-02,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-02),1.83,,0.57,0.60,78.68,138,cooldown_active,0
 2026-08-02,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),0.96,,0.81,0.60,115.66,143,cooldown_active,0
 2026-08-02,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),0.89,,0.70,0.60,123.04,175,cooldown_active,0
@@ -103989,7 +103989,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-03,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),0.35,,0.73,0.60,60.51,83,cooldown_active,0
 2026-08-03,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),0.95,,0.83,0.60,53.14,64,cooldown_active,0
 2026-08-03,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),4.58,,0.72,0.60,62.33,86,cooldown_active,0
-2026-08-03,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),3.54,,null,0.60,21.24,0,cooldown_active,0
+2026-08-03,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),3.54,,null,0.60,21.24,0,cooldown_active,0
 2026-08-03,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,4.24,,0.58,0.60,77.63,134,none,0
 2026-08-03,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),3.85,,0.81,0.60,117.65,146,cooldown_active,0
 2026-08-03,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),3.35,,0.67,0.60,117.25,175,cooldown_active,0
@@ -105687,7 +105687,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-04,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),1.59,,0.74,0.60,57.91,78,cooldown_active,0
 2026-08-04,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),1.01,,0.84,0.60,51.05,61,cooldown_active,0
 2026-08-04,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),4.04,,0.71,0.60,60.84,86,cooldown_active,0
-2026-08-04,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),2.96,,null,0.60,22.27,0,cooldown_active,0
+2026-08-04,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),2.96,,null,0.60,22.27,0,cooldown_active,0
 2026-08-04,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,bid_increase,cpa_below_target,1.51,1.61,0.56,0.60,69.81,125,none,0
 2026-08-04,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),4.30,,0.81,0.60,120.91,149,cooldown_active,0
 2026-08-04,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),4.20,,0.67,0.60,111.97,166,cooldown_active,0
@@ -107385,7 +107385,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-05,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),0.53,,0.72,0.60,55.40,77,cooldown_active,0
 2026-08-05,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),1.28,,0.81,0.60,44.64,55,cooldown_active,0
 2026-08-05,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),0.38,,0.71,0.60,63.63,89,cooldown_active,0
-2026-08-05,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),2.58,,null,0.60,24.30,0,cooldown_active,0
+2026-08-05,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),2.58,,null,0.60,24.30,0,cooldown_active,0
 2026-08-05,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-13),4.68,,0.55,0.60,73.11,134,cooldown_active,0
 2026-08-05,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),1.78,,0.79,0.60,110.69,141,cooldown_active,0
 2026-08-05,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),3.01,,0.69,0.60,109.57,159,cooldown_active,0
@@ -109083,7 +109083,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-06,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),0.79,,0.69,0.60,55.31,80,cooldown_active,0
 2026-08-06,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),4.71,,0.78,0.60,46.23,59,cooldown_active,0
 2026-08-06,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),2.27,,0.73,0.60,61.07,84,cooldown_active,0
-2026-08-06,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),2.78,,null,0.60,24.45,0,cooldown_active,0
+2026-08-06,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),2.78,,null,0.60,24.45,0,cooldown_active,0
 2026-08-06,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-13),1.40,,0.55,0.60,76.31,139,cooldown_active,0
 2026-08-06,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),2.49,,0.79,0.60,107.62,136,cooldown_active,0
 2026-08-06,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),0.37,,0.70,0.60,110.67,159,cooldown_active,0
@@ -110781,7 +110781,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-07,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),3.31,,0.70,0.60,54.14,77,cooldown_active,0
 2026-08-07,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),3.18,,0.79,0.60,44.16,56,cooldown_active,0
 2026-08-07,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),4.06,,0.75,0.60,64.56,86,cooldown_active,0
-2026-08-07,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),2.55,,null,0.60,24.90,0,cooldown_active,0
+2026-08-07,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),2.55,,null,0.60,24.90,0,cooldown_active,0
 2026-08-07,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,4.73,,0.58,0.60,77.44,133,cooldown_active,0
 2026-08-07,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),4.86,,0.75,0.60,106.39,141,cooldown_active,0
 2026-08-07,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),2.41,,0.69,0.60,102.03,148,cooldown_active,0
@@ -112479,7 +112479,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-08,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),2.97,,0.70,0.60,54.60,78,cooldown_active,0
 2026-08-08,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),4.08,,0.77,0.60,46.24,60,cooldown_active,0
 2026-08-08,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),3.37,,0.74,0.60,59.24,80,cooldown_active,0
-2026-08-08,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),4.44,,null,0.60,24.04,0,cooldown_active,0
+2026-08-08,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),4.44,,null,0.60,24.04,0,cooldown_active,0
 2026-08-08,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.84,,0.60,0.60,85.25,141,cooldown_active,0
 2026-08-08,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),3.05,,0.79,0.60,116.33,147,cooldown_active,0
 2026-08-08,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),1.04,,0.67,0.60,107.52,160,cooldown_active,0
@@ -114177,7 +114177,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-09,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-09),1.38,,0.76,0.60,61.01,80,cooldown_active,0
 2026-08-09,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-09),3.90,,0.74,0.60,44.47,60,cooldown_active,0
 2026-08-09,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-09),4.45,,0.75,0.60,62.94,84,cooldown_active,0
-2026-08-09,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),4.77,,null,0.60,21.53,0,cooldown_active,0
+2026-08-09,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-09),4.77,,null,0.60,21.53,0,cooldown_active,0
 2026-08-09,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,1.92,,0.62,0.60,89.85,146,cooldown_active,0
 2026-08-09,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-09),0.35,,0.78,0.60,116.66,150,cooldown_active,0
 2026-08-09,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-09),3.30,,0.69,0.60,113.24,165,cooldown_active,0
@@ -115875,7 +115875,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-10,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,bid_decrease,cpa_above_target,4.70,3.76,0.74,0.60,58.82,80,none,0
 2026-08-10,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,bid_decrease,cpa_above_target,3.97,3.18,0.73,0.60,40.76,56,none,0
 2026-08-10,EQLS_DK_Competitor,competitor,10130024,tone control,T4,bid_decrease,cpa_above_target,1.71,1.37,0.72,0.60,62.04,86,none,0
-2026-08-10,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-10),3.80,,null,0.60,20.83,0,cooldown_active,0
+2026-08-10,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,pause,wasted_spend_pause,3.80,,null,0.60,20.83,0,none,0
 2026-08-10,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-13),4.02,,0.63,0.60,88.24,141,cooldown_active,0
 2026-08-10,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,bid_decrease,cpa_above_target,3.93,3.14,0.80,0.60,115.72,145,none,0
 2026-08-10,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,bid_decrease,cpa_above_target,4.37,3.56,0.71,0.60,115.24,162,none,0
@@ -117573,7 +117573,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-11,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),2.39,,0.73,0.60,55.64,76,cooldown_active,0
 2026-08-11,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),1.01,,0.75,0.60,39.03,52,cooldown_active,0
 2026-08-11,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),3.59,,0.75,0.60,64.18,86,cooldown_active,0
-2026-08-11,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,pause,wasted_spend_pause,0.53,,null,0.60,20.33,0,none,0
+2026-08-11,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),0.53,,null,0.60,20.33,0,cooldown_active,0
 2026-08-11,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.21,,0.62,0.60,94.90,154,cooldown_active,0
 2026-08-11,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),3.98,,0.82,0.60,115.94,141,cooldown_active,0
 2026-08-11,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),0.84,,0.71,0.60,118.99,167,cooldown_active,0
@@ -119271,7 +119271,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-12,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),1.20,,0.71,0.60,55.46,78,cooldown_active,0
 2026-08-12,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),4.70,,0.76,0.60,39.70,52,cooldown_active,0
 2026-08-12,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),1.63,,0.73,0.60,62.31,85,cooldown_active,0
-2026-08-12,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),3.57,,null,0.60,21.32,0,cooldown_active,0
+2026-08-12,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),3.57,,null,0.60,21.32,0,cooldown_active,0
 2026-08-12,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-13),0.40,,0.62,0.60,90.49,145,cooldown_active,0
 2026-08-12,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),2.86,,0.82,0.60,120.15,146,cooldown_active,0
 2026-08-12,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),1.90,,0.70,0.60,135.78,194,cooldown_active,0
@@ -120969,7 +120969,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-13,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),2.67,,0.72,0.60,51.70,72,cooldown_active,0
 2026-08-13,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),3.13,,0.76,0.60,39.27,52,cooldown_active,0
 2026-08-13,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),3.29,,0.77,0.60,65.62,85,cooldown_active,0
-2026-08-13,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),3.24,,null,0.60,23.52,0,cooldown_active,0
+2026-08-13,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),3.24,,null,0.60,23.52,0,cooldown_active,0
 2026-08-13,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.15,,0.60,0.60,85.27,141,cooldown_active,0
 2026-08-13,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),0.40,,0.79,0.60,122.36,155,cooldown_active,0
 2026-08-13,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),4.89,,0.70,0.60,136.59,194,cooldown_active,0
@@ -122667,7 +122667,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-14,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),0.58,,0.73,0.60,57.76,79,cooldown_active,0
 2026-08-14,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),3.52,,0.75,0.60,42.93,57,cooldown_active,0
 2026-08-14,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),1.47,,0.72,0.60,60.42,84,cooldown_active,0
-2026-08-14,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),4.97,,3.67,0.60,25.69,7,cooldown_active,0
+2026-08-14,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),4.97,,3.67,0.60,25.69,7,cooldown_active,0
 2026-08-14,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,bid_increase,cpa_below_target,3.01,3.17,0.57,0.60,82.38,145,none,0
 2026-08-14,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),0.46,,0.82,0.60,119.19,146,cooldown_active,0
 2026-08-14,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),2.67,,0.71,0.60,139.66,198,cooldown_active,0
@@ -124365,7 +124365,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-15,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),2.29,,0.77,0.60,58.40,76,cooldown_active,0
 2026-08-15,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),0.29,,0.76,0.60,43.14,57,cooldown_active,0
 2026-08-15,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),0.68,,0.71,0.60,65.30,92,cooldown_active,0
-2026-08-15,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),4.55,,2.43,0.60,26.70,11,cooldown_active,0
+2026-08-15,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),4.55,,2.43,0.60,26.70,11,cooldown_active,0
 2026-08-15,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.41,,0.58,0.60,87.08,150,cooldown_active,0
 2026-08-15,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),1.03,,0.78,0.60,107.00,138,cooldown_active,0
 2026-08-15,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),3.00,,0.70,0.60,132.27,188,cooldown_active,0
@@ -126063,7 +126063,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-16,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),2.52,,0.72,0.60,54.35,76,cooldown_active,0
 2026-08-16,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),4.94,,0.79,0.60,43.67,55,cooldown_active,0
 2026-08-16,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),2.20,,0.72,0.60,65.36,91,cooldown_active,0
-2026-08-16,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),1.32,,1.75,0.60,27.98,16,cooldown_active,0
+2026-08-16,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),1.32,,1.75,0.60,27.98,16,cooldown_active,0
 2026-08-16,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.98,,0.58,0.60,84.66,145,cooldown_active,0
 2026-08-16,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),0.46,,0.76,0.60,109.19,144,cooldown_active,0
 2026-08-16,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),3.54,,0.68,0.60,126.15,185,cooldown_active,0
@@ -127761,7 +127761,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-17,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),1.96,,0.73,0.60,60.06,82,cooldown_active,0
 2026-08-17,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),1.10,,0.79,0.60,41.68,53,cooldown_active,0
 2026-08-17,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),0.51,,0.72,0.60,68.27,95,cooldown_active,0
-2026-08-17,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),3.61,,1.36,0.60,28.64,21,cooldown_active,0
+2026-08-17,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),3.61,,1.36,0.60,28.64,21,cooldown_active,0
 2026-08-17,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-23),2.01,,0.57,0.60,85.84,151,cooldown_active,0
 2026-08-17,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),1.52,,0.75,0.60,118.50,158,cooldown_active,0
 2026-08-17,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),1.26,,0.67,0.60,132.77,198,cooldown_active,0
@@ -129459,7 +129459,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-18,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),4.89,,0.73,0.60,63.86,87,cooldown_active,0
 2026-08-18,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),2.17,,0.76,0.60,44.77,59,cooldown_active,0
 2026-08-18,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),0.86,,0.72,0.60,60.82,85,cooldown_active,0
-2026-08-18,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),2.82,,1.13,0.60,28.24,25,cooldown_active,0
+2026-08-18,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),2.82,,1.13,0.60,28.24,25,cooldown_active,0
 2026-08-18,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.02,,0.61,0.60,90.00,148,cooldown_active,0
 2026-08-18,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),2.01,,0.72,0.60,113.01,157,cooldown_active,0
 2026-08-18,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),0.90,,0.68,0.60,129.90,191,cooldown_active,0
@@ -131157,7 +131157,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-19,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-19),4.99,,0.78,0.60,69.23,89,cooldown_active,0
 2026-08-19,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-19),3.60,,0.75,0.60,42.81,57,cooldown_active,0
 2026-08-19,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-19),2.75,,0.68,0.60,65.07,96,cooldown_active,0
-2026-08-19,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),1.33,,0.97,0.60,28.07,29,cooldown_active,0
+2026-08-19,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-19),1.33,,0.97,0.60,28.07,29,cooldown_active,0
 2026-08-19,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,0.89,,0.62,0.60,92.15,149,cooldown_active,0
 2026-08-19,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-19),2.23,,0.70,0.60,112.01,160,cooldown_active,0
 2026-08-19,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-19),2.90,,0.70,0.60,115.66,165,cooldown_active,0
@@ -132855,7 +132855,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-20,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,bid_decrease,cpa_above_target,0.71,0.57,0.77,0.60,73.49,95,none,0
 2026-08-20,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,bid_decrease,cpa_above_target,2.09,1.67,0.77,0.60,39.45,51,none,0
 2026-08-20,EQLS_DK_Competitor,competitor,10130024,tone control,T4,bid_decrease,cpa_above_target,1.79,1.71,0.63,0.60,64.01,102,none,0
-2026-08-20,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-20),0.92,,0.81,0.60,25.84,32,cooldown_active,0
+2026-08-20,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,bid_decrease,cpa_above_target,0.92,0.74,0.81,0.60,25.84,32,none,0
 2026-08-20,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-23),2.61,,0.65,0.60,93.19,144,cooldown_active,0
 2026-08-20,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,bid_decrease,cpa_above_target,2.30,1.89,0.71,0.60,102.69,145,none,0
 2026-08-20,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,bid_decrease,cpa_above_target,1.07,0.89,0.70,0.60,107.62,153,none,0
@@ -134553,7 +134553,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-21,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),4.21,,0.76,0.60,67.74,89,cooldown_active,0
 2026-08-21,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),2.66,,0.80,0.60,38.19,48,cooldown_active,0
 2026-08-21,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),4.36,,0.63,0.60,68.69,109,cooldown_active,0
-2026-08-21,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,bid_decrease,cpa_above_target,2.68,2.14,0.83,0.60,25.73,31,none,0
+2026-08-21,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),2.68,,0.83,0.60,25.73,31,cooldown_active,0
 2026-08-21,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-08-23),3.23,,0.65,0.60,93.90,144,cooldown_active,0
 2026-08-21,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),0.30,,0.71,0.60,102.09,144,cooldown_active,0
 2026-08-21,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),0.91,,0.70,0.60,107.92,155,cooldown_active,0
@@ -136251,7 +136251,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-22,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),2.45,,0.72,0.60,64.42,89,cooldown_active,0
 2026-08-22,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),2.53,,0.79,0.60,36.35,46,cooldown_active,0
 2026-08-22,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),3.98,,0.67,0.60,70.60,105,cooldown_active,0
-2026-08-22,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),4.26,,0.79,0.60,26.88,34,cooldown_active,0
+2026-08-22,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),4.26,,0.79,0.60,26.88,34,cooldown_active,0
 2026-08-22,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.72,,0.62,0.60,79.79,129,cooldown_active,0
 2026-08-22,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),3.86,,0.68,0.60,108.79,159,cooldown_active,0
 2026-08-22,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),1.20,,0.72,0.60,111.99,156,cooldown_active,0
@@ -137949,7 +137949,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-23,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),0.72,,0.74,0.60,66.65,90,cooldown_active,0
 2026-08-23,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),1.75,,0.76,0.60,35.66,47,cooldown_active,0
 2026-08-23,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),3.31,,0.65,0.60,70.91,109,cooldown_active,0
-2026-08-23,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),1.11,,0.82,0.60,26.31,32,cooldown_active,0
+2026-08-23,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),1.11,,0.82,0.60,26.31,32,cooldown_active,0
 2026-08-23,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.00,,0.62,0.60,77.15,124,cooldown_active,0
 2026-08-23,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),3.04,,0.66,0.60,110.23,166,cooldown_active,0
 2026-08-23,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),0.95,,0.76,0.60,115.40,151,cooldown_active,0
@@ -139647,7 +139647,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-24,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),4.01,,0.74,0.60,66.20,90,cooldown_active,0
 2026-08-24,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),1.78,,0.78,0.60,37.44,48,cooldown_active,0
 2026-08-24,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),4.19,,0.66,0.60,71.21,108,cooldown_active,0
-2026-08-24,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),1.58,,0.83,0.60,25.66,31,cooldown_active,0
+2026-08-24,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),1.58,,0.83,0.60,25.66,31,cooldown_active,0
 2026-08-24,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,bid_decrease,cpa_above_target,2.80,2.59,0.64,0.60,77.28,120,none,0
 2026-08-24,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),1.82,,0.67,0.60,103.64,154,cooldown_active,0
 2026-08-24,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),1.49,,0.84,0.60,114.35,136,cooldown_active,0
@@ -141345,7 +141345,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-25,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),2.04,,0.77,0.60,66.58,87,cooldown_active,0
 2026-08-25,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),1.01,,0.76,0.60,34.97,46,cooldown_active,0
 2026-08-25,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),1.31,,0.64,0.60,75.51,118,cooldown_active,0
-2026-08-25,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),3.19,,0.88,0.60,26.33,30,cooldown_active,0
+2026-08-25,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),3.19,,0.88,0.60,26.33,30,cooldown_active,0
 2026-08-25,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,cooldown_active (until 2026-09-02),3.26,,0.64,0.60,75.25,118,cooldown_active,0
 2026-08-25,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),3.72,,0.68,0.60,104.40,154,cooldown_active,0
 2026-08-25,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),0.40,,0.82,0.60,115.65,141,cooldown_active,0
@@ -143043,7 +143043,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-26,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),2.63,,0.72,0.60,62.08,86,cooldown_active,0
 2026-08-26,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),4.12,,0.76,0.60,38.59,51,cooldown_active,0
 2026-08-26,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),1.44,,0.66,0.60,70.40,107,cooldown_active,0
-2026-08-26,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),4.33,,0.83,0.60,24.82,30,cooldown_active,0
+2026-08-26,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),4.33,,0.83,0.60,24.82,30,cooldown_active,0
 2026-08-26,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.23,,0.62,0.60,72.58,118,cooldown_active,0
 2026-08-26,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),2.29,,0.68,0.60,102.57,151,cooldown_active,0
 2026-08-26,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),1.50,,0.82,0.60,117.30,143,cooldown_active,0
@@ -144741,7 +144741,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-27,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),0.42,,0.73,0.60,57.57,79,cooldown_active,0
 2026-08-27,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),2.83,,0.72,0.60,39.58,55,cooldown_active,0
 2026-08-27,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),1.62,,0.70,0.60,66.16,95,cooldown_active,0
-2026-08-27,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),1.69,,0.83,0.60,25.74,31,cooldown_active,0
+2026-08-27,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),1.69,,0.83,0.60,25.74,31,cooldown_active,0
 2026-08-27,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,2.54,,0.60,0.60,75.34,125,cooldown_active,0
 2026-08-27,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),0.70,,0.68,0.60,115.04,168,cooldown_active,0
 2026-08-27,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),1.44,,0.84,0.60,125.87,149,cooldown_active,0
@@ -146439,7 +146439,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-28,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),1.79,,0.73,0.60,57.89,79,cooldown_active,0
 2026-08-28,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),3.46,,0.73,0.60,41.79,57,cooldown_active,0
 2026-08-28,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),1.75,,0.73,0.60,66.14,91,cooldown_active,0
-2026-08-28,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),2.93,,0.83,0.60,23.27,28,cooldown_active,0
+2026-08-28,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),2.93,,0.83,0.60,23.27,28,cooldown_active,0
 2026-08-28,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.85,,0.62,0.60,78.11,126,cooldown_active,0
 2026-08-28,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),4.13,,0.66,0.60,107.89,163,cooldown_active,0
 2026-08-28,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),0.44,,0.89,0.60,122.33,138,cooldown_active,0
@@ -148137,7 +148137,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-29,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-08-29),2.95,,0.77,0.60,58.73,76,cooldown_active,0
 2026-08-29,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-08-29),1.37,,0.78,0.60,45.10,58,cooldown_active,0
 2026-08-29,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-08-29),3.18,,0.70,0.60,65.11,93,cooldown_active,0
-2026-08-29,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),4.15,,0.79,0.60,21.46,27,cooldown_active,0
+2026-08-29,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-29),4.15,,0.79,0.60,21.46,27,cooldown_active,0
 2026-08-29,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,3.20,,0.61,0.60,85.16,139,cooldown_active,0
 2026-08-29,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-08-29),3.12,,0.72,0.60,107.12,148,cooldown_active,0
 2026-08-29,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-08-29),3.04,,0.83,0.60,120.20,145,cooldown_active,0
@@ -149835,7 +149835,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-30,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,bid_decrease,cpa_above_target,3.64,2.91,0.79,0.60,58.38,74,none,0
 2026-08-30,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,bid_decrease,cpa_above_target,4.01,3.21,0.78,0.60,47.01,60,none,0
 2026-08-30,EQLS_DK_Competitor,competitor,10130024,tone control,T4,bid_decrease,cpa_above_target,1.42,1.16,0.71,0.60,63.23,89,none,0
-2026-08-30,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-08-30),2.51,,0.79,0.60,20.54,26,cooldown_active,0
+2026-08-30,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,bid_decrease,cpa_above_target,2.51,2.01,0.79,0.60,20.54,26,none,0
 2026-08-30,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,0.38,,0.60,0.60,86.95,145,cooldown_active,0
 2026-08-30,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,bid_decrease,cpa_above_target,1.78,1.42,0.78,0.60,106.49,136,none,0
 2026-08-30,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,bid_decrease,cpa_above_target,4.27,3.42,0.78,0.60,124.11,159,none,0
@@ -151533,7 +151533,7 @@ date,campaign,campaign_type,entity_id,keyword_text,tier,action_type,reasoning,be
 2026-08-31,EQLS_DK_Competitor,competitor,10130022,audio effects,T4,no_action,cooldown_active (until 2026-09-08),2.78,,0.77,0.60,57.63,75,cooldown_active,0
 2026-08-31,EQLS_DK_Competitor,competitor,10130023,graphic equalizer,T4,no_action,cooldown_active (until 2026-09-08),3.99,,0.78,0.60,48.63,62,cooldown_active,0
 2026-08-31,EQLS_DK_Competitor,competitor,10130024,tone control,T4,no_action,cooldown_active (until 2026-09-08),1.26,,0.72,0.60,59.72,83,cooldown_active,0
-2026-08-31,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,bid_decrease,cpa_above_target,4.65,3.72,0.76,0.60,20.56,27,none,0
+2026-08-31,EQLS_DK_Competitor,competitor,10130025,treble boost,T4,no_action,cooldown_active (until 2026-09-08),4.65,,0.76,0.60,20.56,27,cooldown_active,0
 2026-08-31,EQLS_DK_Competitor,competitor,10130026,equalizer app download,T4,no_action,within_tolerance,1.53,,0.60,0.60,86.10,144,cooldown_active,0
 2026-08-31,EQLS_DK_Competitor,competitor,10130027,sound equalizer,T4,no_action,cooldown_active (until 2026-09-08),1.02,,0.75,0.60,101.48,135,cooldown_active,0
 2026-08-31,EQLS_DK_Generic,generic,10140000,voice enhancer,T4,no_action,cooldown_active (until 2026-09-08),0.69,,0.74,0.60,113.60,154,cooldown_active,0

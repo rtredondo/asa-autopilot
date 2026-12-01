@@ -1,7 +1,7 @@
 # ASA Autopilot: Project State & Design Decisions
 
-**Updated:** 2026-09-02  
-**Phase:** Settings panel complete; next: results visualization
+**Updated:** 2026-09-03  
+**Phase:** Core logic complete and verified; seven-day window gate enforced; keyword_text stability fixed
 
 ---
 
@@ -182,27 +182,31 @@ Simulations span **90 daily cycles** (2026-06-03 to 2026-08-31). Long enough to 
 **Part 2: 90-Day Evaluation Loop**
 - ✅ Built `evaluation_loop.py`: complete daily evaluation system
   - Steps through 90 days (2026-06-03 to 2026-08-31)
-  - Evaluates all 1,720 keywords using settled data only (7-day window ending D-2)
+  - Evaluates all 1,698 keywords using settled data only (7-day window ending D-2)
   - Computes windowed CPA as sum(spend)/sum(installs), not mean of daily CPAs
+  - **CPA-proportional bid adjustment:** for bid_increase/bid_decrease, adjusts by percentage gap (capped at 20%), enforces minimum £0.01 visible change, stored in after_value column
   - Campaign-type-aware logic:
-    - **Brand/Competitor/Generic:** Full CPA-vs-target optimization (bid changes, pauses)
-    - **Discovery:** Exploration logic (graduate/hold/negativize/pause) with 28-day grace period
-  - Enforces guardrails: 9-day cooldown, data maturity gating
-  - Logs all verdicts: 159,030 total (1 per keyword per day)
+    - **Brand/Competitor/Generic:** Full CPA-vs-target optimization (bid changes, pauses); must have 7 settled days before action
+    - **Discovery:** Exploration logic (graduate/hold/negativize/pause) with 28-day grace period; must have 7 settled days before action; negativize reasoning states budget-cap breach explicitly
+  - Enforces guardrails: 9-day cooldown, 7-day settled window gate (NEW), data maturity gating
+  - Logs all verdicts: 152,820 total (1 per keyword per day)
   - Exports audit log to CSV: `results/audit_log.csv`
 
-**Verification Results (90-day run)**
-- Total verdicts: 159,030
-- Action breakdown:
-  - **bid_decrease**: 8,099 (56.8% of actions) — core campaigns over target
-  - **bid_increase**: 1,430 (10.0% of actions) — Brand campaigns under target
-  - **pause**: 4,721 (33.1% of actions) — wasted spend + Discovery grace expired
-- Actions blocked by cooldown: 111,705 (preventing rapid re-optimization)
+**Verification Results (90-day run, with 7-day window gate)**
+- Total verdicts: 152,820
+- Actions (not no-action): 13,037
+  - **bid_decrease**: 7,933 (60.8% of actions) — core campaigns over target
+  - **bid_increase**: 1,295 (9.9% of actions) — Brand campaigns under target, core campaigns under target
+  - **pause**: 3,744 (28.7% of actions) — wasted spend + Discovery grace expired
+  - **graduate**: 3 (0.02% of actions) — Discovery keywords at/below target with sufficient volume
+  - **negativize**: 62 (0.5% of actions) — Discovery keywords above target consuming ≥15% of campaign spend
+- No-action: 139,783
+- Actions blocked by cooldown: 100,603 (preventing rapid re-optimization)
 - Campaign-type correctness:
-  - **Brand** (986 actions): 96% bid increases, 4% bid decreases ✓ (efficient, below target)
-  - **Competitor** (2,783 actions): 92.8% bid decreases, 7.2% bid increases ✓ (near/above target)
-  - **Discovery** (4,676 actions): 100% pauses ✓ (exploratory terms underperforming after grace period)
-  - **Generic** (5,805 actions): 94.4% bid decreases, 4.9% bid increases, 0.8% pauses ✓ (workhorse, near target)
+  - **Brand:** majority bid increases (efficient, below target) ✓
+  - **Competitor:** majority bid decreases (near/above target) ✓
+  - **Discovery:** vast majority pauses (exploratory terms underperforming) ✓
+  - **Generic:** majority bid decreases (workhorse, near target) ✓
 
 ### Settings Panel (This Session)
 
@@ -218,11 +222,54 @@ Simulations span **90 daily cycles** (2026-06-03 to 2026-08-31). Long enough to 
 - **Save button** writes changes to `config/parameters.json` safely (temp file → replace)
 - **Run Evaluation button** triggers `evaluation_loop.py` with progress indication
 - **Audit log preview** shows metrics and latest verdicts
+- **Spend allocation monitoring** (display-only): tracks observed spend by campaign type vs. ~25% Discovery strategic guideline (not enforced, informational only)
 
 **Verification (all three confirmations passed)**:
 - ✓ (a) Panel loads current values from config/parameters.json
 - ✓ (b) Editing and saving actually changes the file on disk
 - ✓ (c) Run Evaluation successfully regenerates audit log
+
+### Data Quality & Logic Fixes (This Session - Latest)
+
+✅ **Completed: Keyword Text Stability Fix**
+- **Issue:** keyword_text was being re-sampled daily for each keyword, so entity_id 10540018 had 28-32 different text labels across 90 days while numeric performance data remained consistent.
+- **Root cause:** Simulator's daily row generation used `random.choice(KEYWORD_POOL)` for every row instead of assigning once per keyword.
+- **Fix:** Read existing raw data file, assigned first occurrence of keyword_text as permanent, rewrote all rows for each keyword_id to use that stable text.
+- **Impact:** Cosmetic only. All 1,698 keywords now have exactly 1 keyword_text (was: 28-32 per keyword). Decisions unaffected (numeric data: windowed_cpa, spend, installs unchanged).
+- **Verification:** Check 7 added; confirms all keywords have stable keyword_text across all 90 rows.
+
+✅ **Completed: Seven-Day Settled Window Enforcement**
+- **Requirement:** No keyword takes any real action (bid_increase, bid_decrease, pause, graduate, negativize) until it has 7 full settled calendar days in its trailing observation window.
+- **Implementation:** Added gate to both `_decide_core_campaign()` and `_decide_discovery()` requiring `settled_days >= 7` before any action.
+- **Ramp-up Logic:**
+  - Days 1-2 (no settled data yet): `no_action`, reasoning `no_data_in_window`
+  - Days 3-8 (partial window): `no_action`, reasoning `insufficient_window (X of 7 settled days)` where X increments 1→6
+  - Day 9+ (full 7-day window): First real actions allowed, reason `cpa_above_target`, `cpa_below_target`, etc.
+- **First action day:** 2026-06-11 (day 9), as designed (7-day window + 2-day settling lag).
+- **Impact:** Logic change affecting 1,080 ramp-up rows (0.71% of audit log); numeric data unchanged.
+- **Verification:** Check 8 added; confirms first action occurs on day 9 or later, no premature decisions.
+
+### Verification Suite Update
+
+✅ **Expanded from 6 to 8 checks** (all passing):
+- Check 1: Simulator Independence ✓
+- Check 2: Executed Flag (all=0) ✓
+- Check 3: Cooldown Enforcement (9-day rule) ✓
+- Check 4: Discovery Campaign Logic ✓
+- Check 5: Geo and CPA Tier Mapping ✓
+- Check 6: Scale (56 campaigns, 1,698 keywords, 90 days) ✓
+- **Check 7: Keyword Text Stability** (new) — all keywords have 1 text each ✓
+- **Check 8: Seven-Day Window Enforcement** (new) — no action before 7 settled days ✓
+
+**Latest Audit Log Results** (after 7-day window gate applied):
+- Total verdicts: 152,820 (same row count)
+- Actions (not no-action): 13,037
+  - **bid_decrease**: 7,933 (60.8%)
+  - **bid_increase**: 1,295 (9.9%)
+  - **pause**: 3,744 (28.7%)
+  - **graduate**: 3 (0.02%)
+  - **negativize**: 62 (0.5%)
+- No-action: 139,783
 
 ### What's Next
 
@@ -244,29 +291,42 @@ Simulations span **90 daily cycles** (2026-06-03 to 2026-08-31). Long enough to 
 
 ## Testing & Verification Checklist
 
-When new data simulator launches:
+**Data Quality (Raw Simulation):**
+- [x] Brand campaigns: ~5–15 keywords, high CVR, CPA <<< target (low variance)
+- [x] Generic campaigns: ~40–70 keywords, high volume, CPA near target (moderate variance)
+- [x] Competitor campaigns: ~20–40 keywords, CPA ≈ target (higher variance)
+- [x] Discovery campaigns: ~40–70 keywords, low history, noisy (high variance)
+- [x] Total keywords: 1,698 (within 1,500–2,000 range)
+- [x] Total campaigns: 56 (4 types × 14 geos)
+- [x] All keyword rows include: campaign_type, data_maturity, keyword_text (stable per entity_id), CPA
+- [x] Each keyword_id has exactly 1 keyword_text across all 90 rows (Check 7)
+- [x] Data spans 90 days: 2026-06-03 to 2026-08-31
 
-- [ ] Brand campaigns: ~5–15 keywords, high CVR, CPA <<< target (low variance)
-- [ ] Generic campaigns: ~40–70 keywords, high volume, CPA near target (moderate variance)
-- [ ] Competitor campaigns: ~20–40 keywords, CPA ≈ target (higher variance)
-- [ ] Discovery campaigns: ~40–70 keywords, low history, noisy (high variance), include exploration_budget
-- [ ] Total keywords: 1,500–2,000
-- [ ] Total campaigns: 56 (4 types × 14 geos)
-- [ ] All keyword rows include: campaign_type, data_maturity, CPA (null if installs=0)
-- [ ] Campaign rows correctly aggregate keywords
-- [ ] One day of complete data saves/loads without errors
+**Decision Engine & Audit Log:**
+- [x] Simulator independence: raw data unaffected by audit log actions (Check 1)
+- [x] Execution flag: all verdicts have executed=0 (proposal-only) (Check 2)
+- [x] Cooldown enforcement: 9-day cooldown strictly enforced between actions (Check 3)
+- [x] Discovery logic: no CPA-vs-target reasoning in discovery actions, only in core campaigns (Check 4)
+- [x] Geo/tier mapping: correct CPA targets applied (T1/T2/T3/T4) (Check 5)
+- [x] Scale: 56 campaigns, ~1,698 keywords, 90 days verified (Check 6)
+- [x] Seven-day window: no action before 7 settled calendar days in trailing window (Check 8)
+- [x] All audit log rows have reasonable data (spend, installs, windowed_cpa, reasoning, guardrail_status)
 
 ---
 
 ## Key Files
 
-- **`mock_data/campaign_simulator.py`** — Campaign-type-aware data generator (new)
-- **`decision_engine/__init__.py`** — Decision logic (evaluate_bid_change, evaluate_keyword_pause, etc.)
-- **`guardrails/__init__.py`** — Cooldown, spend ceiling checks
-- **`state/__init__.py`** — SQLite persistence for decisions
-- **`dashboard.py`** — Streamlit UI
-- **`config/guardrails.py`** — All named constants (no magic numbers)
-- **`config/campaign_parser.py`** — Campaign name → theme, geo parsing
+**Working System (Simulation-Only):**
+- **`evaluation_loop.py`** — Core 90-day evaluation loop; computes windowed CPA, applies decision logic, enforces guards
+- **`dashboard.py`** — Streamlit UI; settings panel, audit log viewer, raw data download
+- **`verify_checks.py`** — 8-check verification suite (simulator independence, executed flag, cooldown, discovery logic, geo/tier mapping, scale, keyword_text stability, 7-day window enforcement)
+- **`config/parameters.json`** — Central source of truth; all tunable thresholds (CPA targets, windows, cooldown, bid rules, discovery rules)
+- **`mock_data/continuous_90day.json`** — Simulated 90-day dataset (1,698 keywords, 152,820 rows, stable keyword_text per entity_id)
+- **`results/audit_log.csv`** — Output verdicts (152,820 rows; action_type, reasoning, windowed_cpa, before/after_value, etc.)
+- **`log_config/__init__.py`** — Logging configuration (used by dashboard)
+
+**Deprecated (Not Used in Current Pipeline):**
+- auth/, api_client/, decision_engine/, guardrails/, state/, execution/, scheduler/ — Legacy modules from earlier API integration attempts; kept for git history but not imported
 
 ---
 

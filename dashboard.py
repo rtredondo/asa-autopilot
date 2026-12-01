@@ -74,7 +74,7 @@ st.markdown("""
 </style>
 
 <div class="equals-header">
-<div class="equals-title">EQUALS · ASA Decision Engine</div>
+<div class="equals-title">ASA Decision Engine</div>
 <div class="equals-subtitle">Prepared by Rafael Redondo</div>
 </div>
 """, unsafe_allow_html=True)

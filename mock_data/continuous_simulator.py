@@ -347,6 +347,9 @@ def generate_90_day_dataset(start_date_str: str = "2026-08-15", num_days: int = 
     print(f"  Winners (improve over time): {num_winners}")
     print(f"  Budget-dominant (high spend share): {budget_dominant_count}")
 
+    # Pre-assign stable status per keyword (all ENABLED; realistic for live keywords)
+    keyword_status = {kw_id: "ENABLED" for kw_id in trajectories.keys()}
+
     # Generate daily data for all keywords across 90 days
     daily_rows = []
 
@@ -430,7 +433,7 @@ def generate_90_day_dataset(start_date_str: str = "2026-08-15", num_days: int = 
                 "tier": trajectory.tier,
                 "target_cpa": trajectory.target_cpa,
                 "bid_amount": round(random.uniform(0.20, 5.00), 2),
-                "status": random.choice(["ENABLED", "ENABLED", "ENABLED", "PAUSED"]),
+                "status": keyword_status[keyword_id],
             }
             daily_rows.append(keyword_row)
 
