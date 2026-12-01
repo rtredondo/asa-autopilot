@@ -11,9 +11,26 @@ Optimized version:
 
 import json
 import csv
+import os
+import tempfile
+from pathlib import Path
 from datetime import datetime, timedelta
 from collections import defaultdict
 from typing import Optional, Tuple
+
+
+PROJECT_ROOT = Path(__file__).resolve().parent
+REPO_AUDIT_LOG = PROJECT_ROOT / "results" / "audit_log.csv"
+# Used when the project dir isn't writable (e.g. locked-down hosting)
+FALLBACK_AUDIT_LOG = Path(tempfile.gettempdir()) / "asa-autopilot" / "results" / "audit_log.csv"
+
+
+def current_audit_log_path() -> Path:
+    """Return the most recently written audit log (repo or fallback location)."""
+    existing = [p for p in (REPO_AUDIT_LOG, FALLBACK_AUDIT_LOG) if p.exists()]
+    if not existing:
+        return REPO_AUDIT_LOG
+    return max(existing, key=lambda p: p.stat().st_mtime)
 
 
 def load_parameters():
@@ -445,9 +462,15 @@ def main():
     loop = EvaluationLoop(parameters, data)
     loop.run()
 
-    import os
-    os.makedirs('results', exist_ok=True)
-    loop.export_csv('results/audit_log.csv')
+    for audit_log in (REPO_AUDIT_LOG, FALLBACK_AUDIT_LOG):
+        try:
+            os.makedirs(audit_log.parent, exist_ok=True)
+            loop.export_csv(audit_log)
+            break
+        except OSError as e:
+            print(f"Cannot write {audit_log} ({e}); trying fallback location...")
+    else:
+        raise SystemExit("ERROR: no writable location for the audit log")
 
     loop.print_summary()
 

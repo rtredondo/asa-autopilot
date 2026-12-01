@@ -20,6 +20,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).parent))
 
 from log_config import setup_logging
+from evaluation_loop import PROJECT_ROOT, current_audit_log_path
 
 setup_logging(log_level="INFO")
 logger = logging.getLogger(__name__)
@@ -107,11 +108,14 @@ def run_evaluation_loop():
     """Run evaluation_loop.py and return True if successful."""
     try:
         result = subprocess.run(
-            ["python3", "evaluation_loop.py"],
+            [sys.executable, "evaluation_loop.py"],  # same interpreter/venv as the app
             capture_output=True,
             text=True,
             timeout=600,  # 10 minute timeout
+            cwd=PROJECT_ROOT,
         )
+        if result.returncode != 0:
+            logger.error(f"Evaluation loop failed (exit {result.returncode}):\n{result.stderr[-2000:]}")
         return result.returncode == 0
     except subprocess.TimeoutExpired:
         logger.error("Evaluation loop timed out after 10 minutes")
@@ -376,7 +380,7 @@ def render_evaluation_panel():
     st.header("🚀 Run Evaluation")
     st.markdown("Execute the 90-day evaluation loop using current parameters.")
 
-    audit_log_path = Path("results/audit_log.csv")
+    audit_log_path = current_audit_log_path()
 
     col1, col2 = st.columns([1, 3])
 
@@ -399,6 +403,7 @@ def render_evaluation_panel():
         elapsed = time.time() - start_time
 
         if success:
+            audit_log_path = current_audit_log_path()  # may be the temp fallback
             progress_bar.progress(100)
             status_text.empty()
 
